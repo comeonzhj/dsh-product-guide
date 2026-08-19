@@ -1,0 +1,4 @@
+interface:
+  display_name: "DSH 产品设计助手"
+  short_description: "把产品创意翻译成可验证、可撤销的 dsh 插件组合方案"
+  default_prompt: "使用 $dsh-product-designer 把我的 Agent 产品创意转成 dsh 实现方案。"

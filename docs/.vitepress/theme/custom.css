@@ -1,0 +1,47 @@
+:root {
+  --vp-c-brand-1: #d5522a;
+  --vp-c-brand-2: #bd3f1d;
+  --vp-c-brand-3: #9e3218;
+  --vp-c-brand-soft: rgba(213, 82, 42, 0.12);
+  --vp-c-bg: #fbfaf7;
+  --vp-c-bg-alt: #f2efe8;
+  --vp-font-family-base: Inter, "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+
+.VPHomeHero .name,
+.VPHomeHero .text {
+  max-width: 780px;
+}
+
+.VPHomeHero .name {
+  color: var(--vp-c-text-1);
+}
+
+.VPHomeHero .text {
+  letter-spacing: -0.035em;
+}
+
+.product-card {
+  border: 1px solid var(--vp-c-divider);
+  border-left: 4px solid var(--vp-c-brand-1);
+  border-radius: 8px;
+  padding: 16px 18px;
+  margin: 20px 0;
+  background: var(--vp-c-bg-soft);
+}
+
+.product-card > :first-child { margin-top: 0; }
+.product-card > :last-child { margin-bottom: 0; }
+
+.decision {
+  font-size: 1.08rem;
+  font-weight: 650;
+}
+
+.vp-doc table {
+  font-size: 0.92rem;
+}
+
+.vp-doc h2 {
+  margin-top: 42px;
+}
