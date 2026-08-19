@@ -38,7 +38,7 @@ jobs:
       - name: Build site
         env:
           DOCS_BASE: /dsh-product-guide/
-        run: npm run docs:build
+        run: npm run docs:build:site
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v4
